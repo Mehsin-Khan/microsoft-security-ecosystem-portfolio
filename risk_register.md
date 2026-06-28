@@ -1,0 +1,12 @@
+# Risk Register
+
+| Risk ID | Risk Statement | Primary Microsoft Area | Inherent Risk | Existing Control | Residual Risk | Treatment Plan | Evidence Source |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RISK-001 | Unsupported or stale assets may remain outside Defender coverage. | Defender for Endpoint / Intune | High | Endpoint inventory and Defender health tracking | Medium | Onboard, retire, or document exception with owner and expiry | Endpoint Inventory, Defender Health Tracker |
+| RISK-002 | Unhealthy endpoint sensors may reduce detection and response visibility. | Defender for Endpoint | High | Sensor health monitoring and remediation SLA | Medium | Repair sensor, validate signal, and track closure evidence | Defender Health Tracker, Remediation Tracker |
+| RISK-003 | High-risk identity events may allow unauthorized access if not quickly contained. | Microsoft Entra ID | High | Risky sign-in tracker and conditional access controls | Medium | Revoke sessions, reset credentials, and confirm MFA coverage | Entra Risky Sign-ins, Conditional Access |
+| RISK-004 | Non-compliant devices may access sensitive resources. | Microsoft Intune / Entra ID | High | Compliance baseline and CA compliant-device requirement | Medium | Remediate baseline, patch, encryption, firewall, and ASR issues | Intune Compliance Tracker |
+| RISK-005 | Sensitive data may be shared externally or mishandled. | Microsoft Purview DLP | High | DLP policies, triage workflow, and false-positive review | Medium | Close incidents, educate users, tune policy, and escalate true positives | DLP Incident Tracker |
+| RISK-006 | Cloud security recommendations may remain overdue and reduce secure score. | Defender for Cloud | High | Cloud finding severity and SLA dashboard | Medium | Prioritize critical/high recommendations and evidence closure | Cloud Security Findings |
+| RISK-007 | Conditional access exceptions may become permanent without review. | Microsoft Entra ID | Medium | Exception register with expiry and compensating control | Low/Medium | Reduce scope, renew with approval, or remove exception | Conditional Access, Exception Register |
+| RISK-008 | Incident response evidence may be incomplete for audit or lessons learned. | Sentinel-style SIEM workflow | Medium | Incident triage tracker and closure checklist | Low/Medium | Capture timeline, entity, owner action, SLA, and closure rationale | Incident Triage Tracker |

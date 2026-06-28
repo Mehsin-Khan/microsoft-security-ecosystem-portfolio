@@ -1,0 +1,113 @@
+{
+  "package_name": "microsoft-security-ecosystem-portfolio-public",
+  "version": "public_github_sample_v1.0",
+  "generated_date": "2026-06-28",
+  "synthetic_data_statement": "All records are synthetic. No real tenant IDs, domains, usernames, hostnames, email addresses, IP addresses, employer names, or client identifiers are included.",
+  "files": [
+    {
+      "file": "CHANGELOG.md",
+      "size_bytes": 670,
+      "size_human": "0.65 KB",
+      "sha256": "f8cdce2ca5adcbb062c4db469bf820a2ae916720ae1d39f6a10cfbda943740d8",
+      "purpose": "Change log"
+    },
+    {
+      "file": "LICENSE",
+      "size_bytes": 1073,
+      "size_human": "1.05 KB",
+      "sha256": "c5f6f723c7d74a1bbab94ae5ab801600d509f047becf025a8b67729f180ceb23",
+      "purpose": "License / use terms"
+    },
+    {
+      "file": "QA_summary.md",
+      "size_bytes": 1743,
+      "size_human": "1.70 KB",
+      "sha256": "9c0bee64f4d7db9695284ceabfe5d2b2e77902e852442106f4b92dbf7ee369f8",
+      "purpose": "Quality assurance summary"
+    },
+    {
+      "file": "README.md",
+      "size_bytes": 2663,
+      "size_human": "2.60 KB",
+      "sha256": "dfdbf20ed1a6adbea7f61c7e04ff1ad1af7b1c32d3cee061a23ea3f38e4f62e8",
+      "purpose": "Repository overview and positioning"
+    },
+    {
+      "file": "control_mapping.md",
+      "size_bytes": 4334,
+      "size_human": "4.23 KB",
+      "sha256": "9c47f43a361b99afbd93a8a38b149be74735274ab46a8aa4cd4b3cd90d0c0e48",
+      "purpose": "Framework/control mapping document"
+    },
+    {
+      "file": "executive_summary.md",
+      "size_bytes": 2386,
+      "size_human": "2.33 KB",
+      "sha256": "30cda7fbd213eaa1c273f056eb723164f92e4ec046c6d51220edaf09b664c701",
+      "purpose": "Executive-level management summary"
+    },
+    {
+      "file": "github_repo_description.txt",
+      "size_bytes": 267,
+      "size_human": "0.26 KB",
+      "sha256": "df6e8ead186022e97f9a406ea030d1dac27e2042f92a52d80186ba8257bbf849",
+      "purpose": "GitHub metadata helper"
+    },
+    {
+      "file": "github_topics.txt",
+      "size_bytes": 272,
+      "size_human": "0.27 KB",
+      "sha256": "6e67d9fc42e9d8ed77d20cee2d58944ce14e6b5523e6b1b99f25b031e0163777",
+      "purpose": "GitHub metadata helper"
+    },
+    {
+      "file": "governance_and_evidence_checklist.md",
+      "size_bytes": 2028,
+      "size_human": "1.98 KB",
+      "sha256": "487a477cc369142ddb51f0d2a896be930815077ea221eb9a3e756b63e69ea30a",
+      "purpose": "Governance and audit evidence checklist"
+    },
+    {
+      "file": "microsoft-security-ecosystem-portfolio-public.xlsx",
+      "size_bytes": 45523,
+      "size_human": "44.46 KB",
+      "sha256": "76d1049d6de9b1f4391a65dda8bac9fa067a2f2f302f70479f8840aa7b0e39af",
+      "purpose": "Main Excel workbook with operational trackers and executive dashboard"
+    },
+    {
+      "file": "microsoft-security-ecosystem-portfolio-public_workbook_dashboard_render.png",
+      "size_bytes": 245425,
+      "size_human": "239.67 KB",
+      "sha256": "71f259164552a472cedb673b09e5043c9cb4a49fdf7ae6093fcac7e13f6d05f0",
+      "purpose": "Dashboard screenshot / visual evidence"
+    },
+    {
+      "file": "microsoft_security_operations_playbook.md",
+      "size_bytes": 4952,
+      "size_human": "4.84 KB",
+      "sha256": "366958a5d95c177679aa9fbef2487dd403dc4b982fc90cf74e046d94ca8cbe30",
+      "purpose": "Operational workflow playbook"
+    },
+    {
+      "file": "public_executive_dashboard_screenshot.png",
+      "size_bytes": 271582,
+      "size_human": "265.22 KB",
+      "sha256": "56969264691253400bbc2e2a7c3a004cb1b94ba260bdd860bf009365400caf6a",
+      "purpose": "Dashboard screenshot / visual evidence"
+    },
+    {
+      "file": "risk_register.md",
+      "size_bytes": 2436,
+      "size_human": "2.38 KB",
+      "sha256": "66764c2b6d49b615b17cd67e43ee402e348ca12ce9430c650a8f5b0c62f53b7d",
+      "purpose": "Security risk register"
+    },
+    {
+      "file": "upload_guidance.md",
+      "size_bytes": 1464,
+      "size_human": "1.43 KB",
+      "sha256": "859dc980aca4085b049898f55ed13a5820c94c46e7a71de6106ec4bc14d97693",
+      "purpose": "Upload and repo setup guidance"
+    }
+  ]
+}

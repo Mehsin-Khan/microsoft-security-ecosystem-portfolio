@@ -1,0 +1,4 @@
+Repo name: microsoft-security-ecosystem-portfolio
+
+Description:
+Synthetic Microsoft security operations and governance portfolio covering Defender, Entra ID, Intune, Purview DLP, cloud findings, incident triage, remediation tracking, dashboards, and control mapping.
